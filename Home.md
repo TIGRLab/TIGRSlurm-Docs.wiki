@@ -1,13 +1,4 @@
 # Getting Started
-## Section How to use slurm
-- Make a simple script like sleep then echo
-- How to check the job you submitted and where it is 
-	- Introduce squeue, sacct, sbatch, sinfo
-- Properties of submitted scripts (FS access etc)??
-- How to cancel that job
-
-***
-
 ### The Kimel SLURM system
 
 Before using the queue it's useful to know what's available for you to use on the system. The queue consists of groups of computers called **partitions**:
